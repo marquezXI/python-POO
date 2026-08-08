@@ -11,10 +11,9 @@ class Pessoa:
     def falar(self, assunto):
         if self.comendo:
             print(f'{self.nome} não pode falar comendo.')
-            return
-
-        print(f'{self.nome} esta falando sobre {assunto}')
-        self.falando = True
+        else:
+            print(f'{self.nome} esta falando sobre {assunto}')
+            self.falando = True
 
     def parar_falar(self):
         if not self.falando:
@@ -31,10 +30,9 @@ class Pessoa:
 
         if self.falando:
             print(f'{self.nome}  não pode comer falando.')
-
-
-        print(f'{self.nome} esta comendo {alimento}.')
-        self.comendo = True
+        else:
+            print(f'{self.nome} esta comendo {alimento}.')
+            self.comendo = True
 
     def parar_comer(self):
         if  not self.comendo:
@@ -45,4 +43,4 @@ class Pessoa:
         self.comendo = False
 
     def get_ano_nascimento(self):
-        pass
+        print(self.ano_atual - self.idade)
